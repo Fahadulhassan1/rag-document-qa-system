@@ -1,0 +1,1 @@
+This is the second document. It provides insights into the architecture of RAG and how it works. RAG combines retrieval of relevant documents with generation of responses, allowing for more accurate and context-aware outputs.

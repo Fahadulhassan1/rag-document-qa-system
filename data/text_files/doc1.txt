@@ -1,0 +1,1 @@
+This is the first document. It contains information about RAG and its applications. RAG stands for Retrieval-Augmented Generation, which is a powerful technique for enhancing the capabilities of language models.

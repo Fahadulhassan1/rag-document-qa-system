@@ -1,0 +1,1 @@
+This is the third document. It discusses the benefits of using RAG for various use cases and industries. RAG can be used for question answering, summarization, and more, making it a versatile tool for leveraging large language models effectively.
